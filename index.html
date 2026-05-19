@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Adil B. | Data Analyst Portfolio</title>
+    <meta name="description" content="Portfolio of Mohammed Adil B., a detail-oriented Data Analyst skilled in SQL, Python, Excel, and Power BI.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Canvas for Particle Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">M. Adil<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact" class="btn-nav">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section-padding">
+            <div class="hero-content fade-in-up">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="glitch" data-text="Mohammed Adil.B">Mohammed Adil.B</h1>
+                <h2 class="role">Data Analyst <span class="cursor">|</span></h2>
+                <p class="summary-short">Turning complex datasets into actionable insights through SQL, Python, and Power BI.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="../Mohammed_Adil_Resume.pdf" class="btn btn-secondary" target="_blank" download="Mohammed_Adil_Resume.pdf">Download Resume</a>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:mohammadilb87@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://www.linkedin.com/in/mohammad-adil-b-0903322a9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/mdadil9344" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll Down</p>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text glass-card fade-in">
+                        <h3>Detail-oriented and analytical Data Analyst</h3>
+                        <p>I specialize in data cleaning, visualization, and deriving actionable insights from complex datasets. My passion lies in finding the hidden stories within numbers and using them to drive strategic business decisions.</p>
+                        
+                        <div class="education-block mt-4">
+                            <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+                            <ul class="timeline-mini">
+                                <li>
+                                    <div class="timeline-date">2022 - 2026</div>
+                                    <div class="timeline-info">
+                                        <h5>Priyadarshini Engineering College</h5>
+                                        <p>CGPA: 10.0 / 8.4</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-date">2021</div>
+                                    <div class="timeline-info">
+                                        <h5>HSLC (Islamiah Boys Hr.sec School)</h5>
+                                        <p>Percentage: 100 / 87</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="timeline-date">2019 - 2020</div>
+                                    <div class="timeline-info">
+                                        <h5>SSLC (Fathima Matric Hr.sec School)</h5>
+                                        <p>Percentage: 100 / 91</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-container fade-in delay-1">
+                        <div class="stat-card">
+                            <i class="fas fa-database"></i>
+                            <h4>Data Handling</h4>
+                            <p>Proficient in cleaning & transforming large datasets.</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-chart-pie"></i>
+                            <h4>Visualization</h4>
+                            <p>Crafting interactive dashboards & reports.</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fas fa-robot"></i>
+                            <h4>GenAI Integration</h4>
+                            <p>Leveraging AI for automated data insights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-padding bg-alt">
+            <div class="container">
+                <h2 class="section-title">Work Experience</h2>
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item fade-in-up">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">Sep 2025</span>
+                            <h3>Data Analyst Intern</h3>
+                            <h4>Deloitte</h4>
+                            <ul class="task-list">
+                                <li>Analyzed large datasets using SQL and Excel to identify trends and support business decision-making.</li>
+                                <li>Developed interactive dashboards in Power BI to visualize key performance metrics and improve reporting efficiency.</li>
+                                <li>Performed data cleaning and exploratory data analysis (EDA) to ensure data accuracy and actionable insights.</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/1CRfym-HLuA2r_LH82Omkyn4mSGgtReQX/view?usp=drive_link" target="_blank" class="btn btn-secondary" style="margin-top: 15px; font-size: 0.85rem; padding: 6px 12px; display: inline-block;"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+                    <!-- Experience 2 -->
+                    <div class="timeline-item fade-in-up delay-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="date">July 2025</span>
+                            <h3>GenAI-Powered Data Analytics Program</h3>
+                            <h4>Tata</h4>
+                            <ul class="task-list">
+                                <li>Completed hands-on training in data analytics integrated with Generative AI techniques for data interpretation and automation.</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/11tv0UWXGWBaRhYaTvrJWzutUswLDNQ7B/view?usp=drive_link" target="_blank" class="btn btn-secondary" style="margin-top: 15px; font-size: 0.85rem; padding: 6px 12px; display: inline-block;"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card fade-in-up">
+                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Sales Performance Dashboard</h3>
+                        <div class="tags">
+                            <span>Power BI</span>
+                            <span>Excel</span>
+                            <span>Power Query</span>
+                        </div>
+                        <p>Developed an interactive dashboard to analyze sales performance across regions, products, and customer segments. Performed robust data cleaning to improve reporting accuracy.</p>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card fade-in-up delay-1">
+                        <div class="project-icon"><i class="fas fa-users"></i></div>
+                        <h3>Customer Segmentation Analysis</h3>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                        </div>
+                        <p>Conducted EDA and applied clustering techniques on customer datasets to segment purchasing behavior, generating insights to improve targeted marketing and retention.</p>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card fade-in-up delay-2">
+                        <div class="project-icon"><i class="fas fa-brain"></i></div>
+                        <h3>GenAI-Powered Data Insights Tool</h3>
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>SQL</span>
+                            <span>GenAI</span>
+                            <span>Power BI</span>
+                        </div>
+                        <p>Built a data analytics solution integrating Generative AI to automate insight generation from structured datasets, utilizing Python/SQL for preprocessing and Power BI for visuals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Certifications Section -->
+        <section id="skills" class="section-padding bg-alt">
+            <div class="container">
+                <div class="skills-cert-wrapper">
+                    <div class="skills-section fade-in">
+                        <h2 class="section-title">Technical Skills</h2>
+                        
+                        <div class="skill-category">
+                            <h3>Programming & Query Languages</h3>
+                            <div class="skill-tags">
+                                <span class="tag tech-tag">Python</span>
+                                <span class="tag tech-tag">MySQL</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Data Visualization</h3>
+                            <div class="skill-tags">
+                                <span class="tag tech-tag">Power BI</span>
+                                <span class="tag tech-tag">Tableau</span>
+                                <span class="tag tech-tag">Matplotlib</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Data Analysis & Processing</h3>
+                            <div class="skill-tags">
+                                <span class="tag tech-tag">Data Cleaning</span>
+                                <span class="tag tech-tag">Data Transformation</span>
+                                <span class="tag tech-tag">EDA</span>
+                                <span class="tag tech-tag">Data Wrangling</span>
+                                <span class="tag tech-tag">Statistical Analysis</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Soft Skills</h3>
+                            <div class="skill-tags">
+                                <span class="tag soft-tag">Problem Solving</span>
+                                <span class="tag soft-tag">Team Collaboration</span>
+                                <span class="tag soft-tag">Adaptability</span>
+                                <span class="tag soft-tag">Communication</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="certs-section fade-in delay-1">
+                        <h2 class="section-title">Certifications</h2>
+                        <a href="https://drive.google.com/file/d/1CRfym-HLuA2r_LH82Omkyn4mSGgtReQX/view?usp=drive_link" target="_blank" class="cert-card glass-card" style="text-decoration: none; color: inherit; display: flex;">
+                            <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                            <div class="cert-info">
+                                <h3>Deloitte Data Analyst</h3>
+                                <p>View my certification for completing the Deloitte Data Analyst internship.</p>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1CeCHJY0Oey7F60oVkyCnGoM2FRUhHOYa/view?usp=drive_link" target="_blank" class="cert-card glass-card" style="text-decoration: none; color: inherit; display: flex;">
+                            <div class="cert-icon"><i class="fab fa-google"></i></div>
+                            <div class="cert-info">
+                                <h3>Google Cloud Data Analytics</h3>
+                                <p>SQL-based querying with BigQuery, data processing, and cloud-based analytics workflows.</p>
+                            </div>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1CZplmYe-Z8EZ-Xuyaju__lrD5PbLEQF4/view?usp=drive_link" target="_blank" class="cert-card glass-card" style="text-decoration: none; color: inherit; display: flex;">
+                            <div class="cert-icon"><i class="fab fa-kaggle"></i></div>
+                            <div class="cert-info">
+                                <h3>Python Coder by Kaggle</h3>
+                                <p>Practical experience in Python for data analysis, cleaning, manipulation, and visualization.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding">
+            <div class="container text-center">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="contact-subtitle">Looking for a detail-oriented Data Analyst to join your team? I'm open to opportunities.</p>
+                
+                <div class="contact-methods">
+                    <a href="mailto:mohammadilb87@gmail.com" class="contact-card glass-card fade-in">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>mohammadilb87@gmail.com</p>
+                    </a>
+                    <a href="tel:+919344991087" class="contact-card glass-card fade-in delay-1">
+                        <i class="fas fa-phone"></i>
+                        <h3>Phone</h3>
+                        <p>+91 9344991087</p>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mohammad-adil-b-0903322a9?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-card glass-card fade-in delay-2">
+                        <i class="fab fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me</p>
+                    </a>
+                    <a href="https://github.com/mdadil9344" target="_blank" class="contact-card glass-card fade-in delay-3">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                        <p>View my code</p>
+                    </a>
+                </div>
+                
+                <a href="mailto:mohammadilb87@gmail.com" class="btn btn-primary btn-large mt-5">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo">M. Adil<span>.</span></div>
+                <p>&copy; 2026 Mohammed Adil B. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
